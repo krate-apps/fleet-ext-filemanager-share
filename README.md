@@ -12,16 +12,52 @@
 </p>
 
 <p align="center">
+  <a href="#configuration">Configuration</a> ·
   <a href="#install">Install</a> ·
   <a href="https://github.com/krate-apps/fleet">Fleet</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket">Official bucket</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket/blob/main/extensions.md">All extensions</a> ·
   <a href="https://github.com/krate-apps/fleet/blob/main/docs/developer/create-extension.md">Create an extension</a>
+
 </p>
 
 ---
 
 <p align="center"><code>org.fleet.filemanager-share</code> · official Fleet extension · SDK worker package</p>
+
+
+<!-- fleet-config:start -->
+## Configuration
+
+Turn this extension **on/off** with **Extensions → Activate / Deactivate**. There is no separate Enabled checkbox in settings; Apply only saves options. After a Fleet host upgrade, use **Reload workers** if RPC returns `extension worker not active`.
+
+### Parameters
+
+#### Create public download link
+
+Adjust Create public download link — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Absolute file path under download_roots (`path`) | text | yes | Placeholder: `/data/downloads` |
+| TTL seconds (0 = no expiry) (`ttlSec`) | number | no | — |
+| Max downloads (0 = unlimited) (`maxDownloads`) | number | no | — |
+
+#### Revoke share token
+
+Adjust Revoke share token — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Share token (`token`) | text | yes | Placeholder: `share-token` |
+
+### Actions
+
+| Action | Notes |
+| --- | --- |
+| Refresh shares | Target: `global` |
+
+<!-- fleet-config:end -->
 
 ## Install
 

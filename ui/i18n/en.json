@@ -1,0 +1,15 @@
+{
+  "actions.list-shares.label": "Refresh shares",
+  "forms.share-create.description": "Adjust Create public download link — essentials first, extras under More options.",
+  "forms.share-create.fields.maxDownloads.label": "Max downloads (0 = unlimited)",
+  "forms.share-create.fields.path.label": "Absolute file path under download_roots",
+  "forms.share-create.fields.path.placeholder": "/data/downloads",
+  "forms.share-create.fields.ttlSec.label": "TTL seconds (0 = no expiry)",
+  "forms.share-create.title": "Create public download link",
+  "forms.share-revoke.description": "Adjust Revoke share token — essentials first, extras under More options.",
+  "forms.share-revoke.fields.token.label": "Share token",
+  "forms.share-revoke.fields.token.placeholder": "share-token",
+  "forms.share-revoke.title": "Revoke share token",
+  "pages.shares.title": "File Shares",
+  "panels.fm-share.title": "File Shares"
+}

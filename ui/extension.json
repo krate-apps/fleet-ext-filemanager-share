@@ -1,65 +1,65 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.filemanager-share",
   "pages": [
     {
       "id": "shares",
-      "title": "File Shares",
+      "title": "pages.shares.title",
       "route": "/ext/org.fleet.filemanager-share/shares"
     }
   ],
   "actions": [
     {
       "id": "list-shares",
-      "label": "Refresh shares",
+      "label": "actions.list-shares.label",
       "target": "global"
     }
   ],
   "panels": [
     {
       "id": "fm-share",
-      "title": "File Shares",
+      "title": "panels.fm-share.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "share-create",
-      "title": "Create public download link",
+      "title": "forms.share-create.title",
       "fields": [
         {
           "name": "path",
-          "label": "Absolute file path under download_roots",
+          "label": "forms.share-create.fields.path.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/downloads"
+          "placeholder": "forms.share-create.fields.path.placeholder"
         },
         {
           "name": "ttlSec",
-          "label": "TTL seconds (0 = no expiry)",
+          "label": "forms.share-create.fields.ttlSec.label",
           "kind": "number"
         },
         {
           "name": "maxDownloads",
-          "label": "Max downloads (0 = unlimited)",
+          "label": "forms.share-create.fields.maxDownloads.label",
           "kind": "number"
         }
       ],
-      "description": "Adjust Create public download link — essentials first, extras under More options."
+      "description": "forms.share-create.description"
     },
     {
       "id": "share-revoke",
-      "title": "Revoke share token",
+      "title": "forms.share-revoke.title",
       "fields": [
         {
           "name": "token",
-          "label": "Share token",
+          "label": "forms.share-revoke.fields.token.label",
           "kind": "text",
           "required": true,
-          "placeholder": "share-token"
+          "placeholder": "forms.share-revoke.fields.token.placeholder"
         }
       ],
-      "description": "Adjust Revoke share token — essentials first, extras under More options."
+      "description": "forms.share-revoke.description"
     }
   ]
 }
